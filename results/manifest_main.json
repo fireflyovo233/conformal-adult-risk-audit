@@ -1,0 +1,58 @@
+{
+  "protocol": "repeated stratified 60/20/20 splits",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "n_rows": 48842,
+  "alpha_cov": 0.1,
+  "alpha_pos": 0.05,
+  "alpha_sweep": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+  ],
+  "groupings": [
+    "sex",
+    "race2",
+    "age4",
+    "sex_race",
+    "race_raw"
+  ],
+  "methods": [
+    "GCP",
+    "MCP",
+    "G-DRC",
+    "G-DRCC"
+  ],
+  "models": [
+    "logistic",
+    "hgb"
+  ],
+  "elapsed_seconds": 294.35243344306946,
+  "python": "3.13.9",
+  "sklearn": "1.7.2",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3"
+}

@@ -1,0 +1,16 @@
+column,kind,n_unique,missing,missing_rate,min,max,most_frequent,most_frequent_count
+age,numeric,74,0,0.0,17.0,90.0,,
+workclass,categorical,9,2799,0.05730723557593874,,,Private,33906.0
+fnlwgt,numeric,28523,0,0.0,12285.0,1490400.0,,
+education,categorical,16,0,0.0,,,HS-grad,15784.0
+education-num,numeric,16,0,0.0,1.0,16.0,,
+marital-status,categorical,7,0,0.0,,,Married-civ-spouse,22379.0
+occupation,categorical,15,2809,0.05751197739650301,,,Prof-specialty,6172.0
+relationship,categorical,6,0,0.0,,,Husband,19716.0
+race,categorical,5,0,0.0,,,White,41762.0
+sex,categorical,2,0,0.0,,,Male,32650.0
+capital-gain,numeric,123,0,0.0,0.0,99999.0,,
+capital-loss,numeric,99,0,0.0,0.0,4356.0,,
+hours-per-week,numeric,96,0,0.0,1.0,99.0,,
+native-country,categorical,42,857,0.017546374022357807,,,United-States,43832.0
+income,categorical,2,0,0.0,,,<=50K,37155.0

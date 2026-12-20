@@ -1,0 +1,13 @@
+{
+  "protocol": "official adult.test held out; adult.data split 80/20 train/calibration",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_pool": 32561,
+  "n_test": 16281,
+  "elapsed_seconds": 62.40514016151428
+}
